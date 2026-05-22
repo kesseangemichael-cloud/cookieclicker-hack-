@@ -1,0 +1,2 @@
+# cookieclicker-hack-
+hack
